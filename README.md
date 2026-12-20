@@ -1388,5 +1388,4 @@ college-library/
 - Use a feature branch for anything experimental, then merge it.
 
 # 33. License
-
 Released under the [MIT License](LICENSE).
